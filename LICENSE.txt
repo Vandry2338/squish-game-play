@@ -1,0 +1,8 @@
+Squish game
+Copyright (c) 2026 Fred. All rights reserved.
+
+The game's own code, art, characters, squishy designs, sounds and words are not licensed
+for copying, changing or sharing without written permission.
+
+Third-party parts keep their own licences, listed in THIRD_PARTY_NOTICES.md:
+Three.js (MIT), MediaPipe hand tracking (Apache 2.0), Arcane Hands kit (MIT).
